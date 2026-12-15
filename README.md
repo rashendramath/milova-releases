@@ -1,5 +1,5 @@
-# ORVEXA for Windows
+# Zorinja for Windows
 
-Download the latest installer: **[ORVEXA-Setup.exe](https://github.com/rashendramath/orvexa-releases/releases/latest/download/ORVEXA-Setup.exe)**
+Download the latest installer: **[Zorinja-Setup.exe](https://github.com/rashendramath/zorinja-releases/releases/latest/download/Zorinja-Setup.exe)**
 
-This repository only holds installers and updates. ORVEXA updates itself from here automatically.
+Zorinja was called ORVEXA before version 0.3. This repository only holds installers and updates; the app updates itself from here.
